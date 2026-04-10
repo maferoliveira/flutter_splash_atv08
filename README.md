@@ -3,7 +3,7 @@
 ## Tecnologias
 - Flutter
 
-## Passo a passo para testar este códico
+## Passo a passo para testar este código
 - 1 Clone este repositório.
 - 2 Abra com VsCode, instale as dependências e execute o lib/main.dart
 ```bash
